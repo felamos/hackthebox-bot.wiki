@@ -15,4 +15,6 @@ Configure [config.json](https://github.com/felamos/hackthebox-bot/blob/master/sr
 
 # Run bot
 
+`cd src/HackTheBox/`
+
 `dotnet run`
