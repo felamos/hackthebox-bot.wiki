@@ -3,7 +3,7 @@ Download runtime : [dotnet core](https://dotnet.microsoft.com/download/dotnet-co
 
 # Configure
 
-Configure [config.json](https://github.com/felamos/hackthebox/blob/master/src/HackTheBox/config.json)
+Configure [config.json](https://github.com/felamos/hackthebox-bot/blob/master/src/HackTheBox/config.json)
 
 * token : [Discord Developer Portal](https://discordapp.com/developers)
 * htb_api : [HackTheBox Settings](https://www.hackthebox.eu/home/settings)
